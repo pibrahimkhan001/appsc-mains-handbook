@@ -44,12 +44,16 @@ def page_shell(title, body, current_id=None, relative_prefix=""):
           </span>
         </a>
       </div>
-      <nav class="header-nav">
-        <a href="{relative_prefix}index.html#papers">Papers</a>
-        <a href="{relative_prefix}chapters/appsc-personalities.html">Personalities</a>
-        <a href="{relative_prefix}chapters/appsc-syllabus.html">Syllabus</a>
-        <button class="theme-toggle" type="button" aria-label="Switch color theme">☾ Dark</button>
-      </nav>
+      <div class="header-right">
+        <nav class="header-nav">
+          <a href="{relative_prefix}index.html#papers">Papers</a>
+          <a href="{relative_prefix}chapters/appsc-personalities.html">Personalities</a>
+          <a href="{relative_prefix}chapters/appsc-syllabus.html">Syllabus</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Switch color theme" id="headerThemeToggle">
+          <span class="theme-icon">☾</span> <span class="theme-label">Dark</span>
+        </button>
+      </div>
     </div>
   </header>
   <div class="layout" id="siteLayout">

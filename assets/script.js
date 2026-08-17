@@ -26,11 +26,13 @@
 
   function applyTheme(theme) {
     root.setAttribute("data-theme", theme);
-    const btn = document.querySelector(".theme-toggle");
-    if (btn) {
-      btn.textContent = theme === "dark" ? "☀ Light" : "☾ Dark";
-      btn.setAttribute("aria-label", theme === "dark" ? "Switch to light mode" : "Switch to dark mode");
-    }
+    const isDark = theme === "dark";
+    document.querySelectorAll(".theme-toggle").forEach(function (btn) {
+      btn.innerHTML = isDark
+        ? '<span class="theme-icon">☀</span> <span class="theme-label">Light</span>'
+        : '<span class="theme-icon">☾</span> <span class="theme-label">Dark</span>';
+      btn.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    });
   }
 
   function initTheme() {
@@ -39,15 +41,14 @@
     const initial = saved || (prefersDark ? "dark" : "light");
     applyTheme(initial);
 
-    const btn = document.querySelector(".theme-toggle");
-    if (btn) {
+    document.querySelectorAll(".theme-toggle").forEach(function (btn) {
       btn.addEventListener("click", function () {
         const current = root.getAttribute("data-theme") || "light";
         const next = current === "dark" ? "light" : "dark";
         applyTheme(next);
         saveTheme(next);
       });
-    }
+    });
   }
 
   const COLLAPSE_KEY = "appsc-sidebar-collapsed";
