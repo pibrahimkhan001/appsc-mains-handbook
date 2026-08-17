@@ -1,0 +1,53 @@
+{
+  "chapters": [
+    {
+      "id": "paper-1-essay",
+      "paper": "Paper I",
+      "title": "General Essay",
+      "description": "PYQs, theme notes, essay frameworks, and AP-connected model essays.",
+      "topics": ["Society", "Governance", "Economy", "Environment", "Science and technology"]
+    },
+    {
+      "id": "paper-2-history-culture-geography",
+      "paper": "Paper II",
+      "title": "History, Culture & Geography",
+      "description": "India and Andhra Pradesh history, culture, geography, maps, and timelines.",
+      "topics": ["Indian history", "Andhra history", "Art and culture", "Indian geography", "Andhra geography"]
+    },
+    {
+      "id": "paper-3-polity-governance-ethics",
+      "paper": "Paper III",
+      "title": "Polity, Governance, Law & Ethics",
+      "description": "Constitutional issues, public administration, law, ethics, and AP governance examples.",
+      "topics": ["Constitution", "Governance", "Law", "Ethics", "Public administration"]
+    },
+    {
+      "id": "paper-4-economy-development",
+      "paper": "Paper IV",
+      "title": "Economy & Development",
+      "description": "Indian and Andhra Pradesh economy, inclusive development, budgets, and contemporary data.",
+      "topics": ["Indian economy", "AP economy", "Agriculture", "Infrastructure", "Human development"]
+    },
+    {
+      "id": "paper-5-science-technology-environment",
+      "paper": "Paper V",
+      "title": "Science, Technology & Environment",
+      "description": "Applied science, technology, disaster management, environment, and AP case studies.",
+      "topics": ["Science", "Technology", "Environment", "Disaster management", "AP ecology"]
+    },
+    {
+      "id": "appsc-personalities",
+      "paper": "Reference",
+      "title": "Personalities of APPSC",
+      "description": "Syllabus-relevant personalities with context, contributions, and answer-use examples.",
+      "topics": ["Freedom movement", "Social reform", "Literature and culture", "Administration", "Science"]
+    },
+    {
+      "id": "appsc-syllabus",
+      "paper": "Reference",
+      "title": "APPSC Mains Syllabus & Pattern",
+      "description": "Comprehensive unit-wise syllabus breakdown for Papers I to V and qualifying exams with official PDF download.",
+      "topics": ["Scheme of Exam", "Paper I Syllabus", "Paper II Syllabus", "Paper III Syllabus", "Paper IV Syllabus", "Paper V Syllabus"]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "last_verified_on": "2026-08-17",
+  "official_catalog_url": "https://portal-psc.ap.gov.in/HomePages/QuestionPapersofVariousNotifications",
+  "source_sets": [
+    {
+      "notification_number": "28/2022",
+      "exam_year": 2023,
+      "label": "APPSC Group-I Mains Examination — Notification 28/2022",
+      "papers": {
+        "paper-1-essay": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-%20I%20-%20General%20Essay_282022_20062023.pdf",
+        "paper-2-history-culture-geography": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper-II%20-HistoryCulturalandGeographyofIndiaandAndhraPradesh_282022_20062023.pdf",
+        "paper-3-polity-governance-ethics": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-III%20-%20PolityConstitutionGovernanceLawandEthics_282022_20062023.pdf",
+        "paper-4-economy-development": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-IV%20-%20Economy%20and%20Development%20of%20India%20and%20Andhra%20Pradesh_282022_20062023.pdf",
+        "paper-5-science-technology-environment": "https://psc.ap.gov.in/Documents/Group_I_282022/QuestionPapers/Paper%20-V%20-%20ScienceTechnologyandEnvironmentalIssues_282022_20062023.pdf"
+      }
+    },
+    {
+      "notification_number": "12/2023",
+      "exam_year": 2025,
+      "label": "APPSC Group-I Mains Examination — Notification 12/2023",
+      "papers": {
+        "paper-1-essay": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperI_General_Essay_122023_05052025.pdf",
+        "paper-2-history-culture-geography": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperII_History_Cultural_Geography_India_Andhra%20Pradesh_122023_06052025.pdf",
+        "paper-3-polity-governance-ethics": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperIIIPolityConstitutionGovernanceLawandEthics_122023_07052025.pdf",
+        "paper-4-economy-development": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperIVEconomyandDevelopmentofIndiaandAndhraPradesh_122023_08052025.pdf",
+        "paper-5-science-technology-environment": "https://psc.ap.gov.in/Documents/GroupI_QuesPapersMains_122023/PaperVScienceTechnologyandEnvironmentalIssues_122023_09052025.pdf"
+      }
+    }
+  ]
+}
